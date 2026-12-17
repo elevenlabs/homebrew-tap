@@ -1,25 +1,25 @@
 class Elevenlabs < Formula
   desc "CLI for the ElevenLabs API"
   homepage "https://github.com/elevenlabs/cli"
-  version "1.19.0"
+  version "1.20.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/elevenlabs/cli/releases/download/v1.19.0/elevenlabs-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "6f31e44f2cc58834dcf03b8b5ff7b14a4de11006c9495afec177dd3ea1345f91"
+      url "https://github.com/elevenlabs/cli/releases/download/v1.20.0/elevenlabs-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "c0db1066fc61ded05467b3736c15f412a255fcc830f5e1a859b1c66ffd8c6e74"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/elevenlabs/cli/releases/download/v1.19.0/elevenlabs-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "b35e56bc37231656e0ee8b0b4a09e098dceecd1a3c2ac5aeede755a2b59c854e"
+      url "https://github.com/elevenlabs/cli/releases/download/v1.20.0/elevenlabs-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "eda56d7efb174df9d40fc0696e5746975db8120ef366df6b9c53ead9bb07a1c3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/elevenlabs/cli/releases/download/v1.19.0/elevenlabs-cli-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4613333b9d612a322346c200cbf8464c9bfb9430f44e4d5b4cb9a9b59ae185d5"
+      url "https://github.com/elevenlabs/cli/releases/download/v1.20.0/elevenlabs-cli-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "8b9b2f247fd97f246861609da46dd753d18130658cb3fbcc58ef2d91753f7242"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/elevenlabs/cli/releases/download/v1.19.0/elevenlabs-cli-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4440be1d4a0692f7126eb260cf3d223eb30eb31a297dbbfdea12f8e00131f7c0"
+      url "https://github.com/elevenlabs/cli/releases/download/v1.20.0/elevenlabs-cli-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2d67495a512639ce037443762abe00f97ad375b794254a3b7eb9e98b38b8924f"
     end
   end
   license "MIT"
